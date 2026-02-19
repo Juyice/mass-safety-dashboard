@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://webgazer.cs.brown.edu/webgazer.js"></script>
+</head>
+<body>
+    <h1>眼动测试 - MASS界面可用性</h1>
+    <div id="map" style="width:800px;height:600px;border:1px solid black;">模拟ECDIS界面</div>
+    
+    <script>
+        webgazer.setGazeListener(function(data) {
+            if(data) console.log("注视点:", data.x, data.y);  // 发送到后端
+        }).begin();
+    </script>
+</body>
+</html>

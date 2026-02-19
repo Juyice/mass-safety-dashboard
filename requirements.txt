@@ -1,0 +1,8 @@
+streamlit
+folium
+streamlit-folium
+plotly
+pandas
+numpy
+neo4j
+scipy
